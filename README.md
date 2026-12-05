@@ -120,6 +120,23 @@ A trending-now row (real, US) looks like this:
 - Trending now returns what Google's feed lists per country, typically about 10 searches.
 - Related queries and topics only appear when Google has enough volume for the term.
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [Google Autocomplete Scraper & API - Keyword Suggestions](https://apify.com/rel8ble/google-autocomplete-scraper)
+- [Google News Scraper & API - News Monitoring, Publisher URLs](https://apify.com/rel8ble/google-news-scraper) ([Python/Node examples](https://github.com/Rel8ble/google-news-api-python))
+- [Google Ads Transparency Center Scraper & API - Ad Library](https://apify.com/rel8ble/google-ads-transparency-scraper) ([Python/Node examples](https://github.com/Rel8ble/google-ads-transparency-scraper-python))
+- [Google Flights Scraper & API - Flight Prices & Fare Tracker](https://apify.com/rel8ble/google-flights-scraper) ([Python/Node examples](https://github.com/Rel8ble/google-flights-api-python))
+- [Google Hotels Scraper & API - Google Travel Hotel Prices](https://apify.com/rel8ble/google-hotels-scraper) ([Python/Node examples](https://github.com/Rel8ble/google-hotels-api-python))
+- [Amazon Bestsellers Scraper - Best Sellers & New Releases API](https://apify.com/rel8ble/amazon-bestsellers-scraper) ([Python/Node examples](https://github.com/Rel8ble/amazon-best-sellers-scraper-python))
+- [App Reviews Scraper - App Store & Google Play Reviews API](https://apify.com/rel8ble/app-reviews-scraper) ([Python/Node examples](https://github.com/Rel8ble/app-reviews-scraper-python))
+- [Product Hunt Scraper - Daily Launches, Leaderboard & Leads](https://apify.com/rel8ble/product-hunt-scraper) ([Python/Node examples](https://github.com/Rel8ble/product-hunt-scraper))
+- [Website Tech Stack Detector - Wappalyzer & BuiltWith Lookup](https://apify.com/rel8ble/website-tech-stack-detector) ([Python/Node examples](https://github.com/Rel8ble/website-tech-stack-detector-python))
+- [Bluesky Scraper - Posts, Profiles, Followers & Search](https://apify.com/rel8ble/bluesky-scraper)
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## Links
 
 - Actor on the Apify Store: https://apify.com/rel8ble/google-trends-scraper
