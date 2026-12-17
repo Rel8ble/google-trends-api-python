@@ -22,7 +22,7 @@ run = client.actor("rel8ble/google-trends-scraper").call(run_input={
 })
 
 searches, trending = [], []
-for item in client.dataset(run["defaultDatasetId"]).iterate_items():
+for item in client.dataset(run.default_dataset_id).iterate_items():
     if item.get("type") == "search":
         searches.append(item)
     elif item.get("type") == "trending":
