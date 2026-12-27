@@ -2,7 +2,7 @@
 
 A short tutorial for pulling **Google Trends data** (the 0-100 interest-over-time timeline, interest by region, top and rising related queries and topics, and today's trending searches) into Python with the [Google Trends Scraper](https://apify.com/rel8ble/google-trends-scraper) on Apify. Google has no public Trends API, and pytrends often breaks on `429 Too Many Requests`; this works as an unofficial, hosted alternative.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($2.50 per 1,000 results). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($5.40 per 1,000 results). The code in this repo is MIT-licensed.
 
 ## How it works
 
